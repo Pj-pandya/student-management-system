@@ -21,5 +21,19 @@ class TestCalculateResult(unittest.TestCase):
             calculate_result([])
 
 
+
+    
+    def test_rejects_non_numeric_marks(self):
+        with self.assertRaises(TypeError):
+            calculate_result([75, "eighty"])
+
+
+
+
+
+
+
+            
 if __name__ == "__main__":
     unittest.main()
+    
